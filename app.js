@@ -171,15 +171,15 @@
         (c) => `
         <div class="schedule-row">
           <div class="schedule-row__time">${escapeHtml(c.time)}</div>
-          <div>
+          <div class="schedule-row__main">
             <div class="schedule-row__title">${escapeHtml(c.title)}</div>
-            <div class="schedule-row__studio">${escapeHtml(c.studio)}</div>
+            <div class="schedule-row__studio">${escapeHtml(c.studio)} <span class="schedule-row__sep" aria-hidden="true">|</span> <span class="schedule-row__coach-inline">${escapeHtml(c.coach)}</span></div>
           </div>
           <div class="schedule-row__coach">${escapeHtml(c.coach)}</div>
           <div class="schedule-row__level-wrap">
             <span class="level-tag ${c.level === "High Output" ? "level-tag--high" : ""}">${escapeHtml(c.level)}</span>
           </div>
-          <button type="button" class="btn btn--outline-light btn--sm" data-open-trial="${escapeHtml(state.day + " " + c.time + " " + c.title)}">Reserve</button>
+          <button type="button" class="btn btn--outline-light btn--sm schedule-row__cta" data-open-trial="${escapeHtml(state.day + " " + c.time + " " + c.title)}">Reserve</button>
         </div>`
       )
       .join("");
