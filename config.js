@@ -4,13 +4,13 @@
  */
 window.GYM_CONFIG = {
   brand: {
-    name: "IRONHOUSE",
-    subname: "ATHLETIC CLUB",
+    name: "XYZ",
+    subname: "GYM",
     city: "Mumbai",
     address: "14 Linking Road, Bandra West, Mumbai 400050",
     phone: "+91 98200 41230",
     whatsapp: "919820041230",
-    email: "frontdesk@ironhouseclub.in",
+    email: "frontdesk@xyzgym.in",
     hours: "Mon to Sat: 5:00 AM to 11:00 PM | Sun: 7:00 AM to 9:00 PM",
     headlineLine1: "BUILT FOR DISCIPLINE.",
     headlineLine2: "TRAIN WITH PURPOSE.",
