@@ -1,4 +1,4 @@
-# IRONHOUSE Athletic Club (Gym Website Prototype)
+# XYZ Gym (Website Prototype)
 
 A fast, static, high-contrast gym website prototype built with HTML, CSS, and vanilla JavaScript. Designed to be easily rebranded for any gym client by editing `config.js`.
 
